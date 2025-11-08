@@ -1,43 +1,25 @@
 <div align="left">
 
 ## Profile
-> _Until I become a Frond-end Developer.._
+> FrondEnd Developer
 - **임승진 | SeungJin Lim**
 - **Dong-Eui University (2024 ~ Now)**
   - Computer Engineering
   - 2024 ~ Now | Dong-Eui University
-  - GDG on Campus DEU Core Member
+  - GDG on Campus DEU Team Member
   - <img src="https://github.com/user-attachments/assets/59e94a32-0a45-4686-a926-67bcde5efae2" width="500" title="jin">
 
 ## Stacks
-### Languages
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-<br/>
+**Frameworks**  
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
-### Frameworks & Libraries
-<img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-
-<br/>
-
-## Now I'm studying
-<img src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=Typescript&logoColor=white"/>
-
-<br/>
-<br/>
-
-<details>
-  <summary><b>What I did</b></summary>
-
-| 일자 | 행사 | 주최/주관 | 결과 |
-|------------|----------------------|----------------------|-----------|
-| 2022년 12월 5일 | 2022학년도 컴퓨터소프트웨어과 소프트웨어 경진대회 BootCamp | 동의과학대학교 컴퓨터소프트웨어과 | 상상구현상 |
-| 2023년 8월 11일 ~ 12일 | [Makers meet AI 메이커톤](https://festa.io/events/3842) | 창업진흥원, 패스파인더, 수학사랑, 3D PLUS | 스폰서상 |
-| 2023년 10월 31일 ~ 11월 01일 | [2023 BDIA JOB FAIR](https://bdiajobfair.ninehire.site/) | 부산광역시, 부산정보산업진흥원, 부산지역 14개 대학교, 원티드 | 최우수상, 입상 |
-| 2023년 11월 03일 | 2023 DIT 캡스톤디자인경진대회 | 동의과학대학교 LINC 3.0 사업단 | Oral 부문 금상 |
-| 2023년 11월 24일 | 2023 디지텍(DigiTect) 캡스톤디자인경진대회 | 디지텍 고등직업교육협의회 | 은상 |
-
-</details>
-
-</div> 
+**Backend / BaaS**  
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
