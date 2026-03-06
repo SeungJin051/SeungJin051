@@ -2,11 +2,7 @@
 
 ## Profile
 > FrondEnd Developer
-- **임승진 | SeungJin Lim**
-- **Dong-Eui University (2024 ~ Now)**
-  - Computer Engineering
-  - 2024 ~ Now | Dong-Eui University
-  - GDG on Campus DEU Team Member
+- **임승진 | Genie**
   - <img src="https://github.com/user-attachments/assets/59e94a32-0a45-4686-a926-67bcde5efae2" width="500" title="jin">
 
 ## Stacks
