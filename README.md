@@ -22,8 +22,8 @@
 
 <a href="https://github.com/SeungJin051/appstore-readme-stats">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeungJin/SeungJin/appstore-stats/appstore-github-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SeungJin/SeungJin/appstore-stats/appstore-transparent.svg" />
-    <img alt="App Store Developer Summary" src="https://raw.githubusercontent.com/SeungJin/SeungJin/appstore-stats/appstore-transparent.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-transparent.svg" />
+    <img alt="App Store Developer Summary" src="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-transparent.svg" />
   </picture>
 </a>
