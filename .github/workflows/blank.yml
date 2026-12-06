@@ -12,7 +12,7 @@ jobs:
   update-card:
     runs-on: ubuntu-latest
     steps:
-      - uses: SeungJin051/appstore-readme-stats@v1
+      - uses: SeungJin051/appstore-readme-stats@main
         with:
           apps: '6754769898'
           countries: 'us,kr'
