@@ -19,3 +19,11 @@
 **Backend / BaaS**  
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+<a href="https://github.com/SeungJin051/appstore-readme-stats">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeungJin/SeungJin/appstore-stats/appstore-github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SeungJin/SeungJin/appstore-stats/appstore-transparent.svg" />
+    <img alt="App Store Developer Summary" src="https://raw.githubusercontent.com/SeungJin/SeungJin/appstore-stats/appstore-transparent.svg" />
+  </picture>
+</a>
