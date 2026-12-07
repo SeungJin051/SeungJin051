@@ -1,6 +1,9 @@
 name: Update App Store Stats
 
 on:
+  push:
+    paths:
+      - '.github/workflows/appstore-stats.yml'
   schedule:
     - cron: '17 0 * * *'
   workflow_dispatch:
@@ -15,6 +18,6 @@ jobs:
       - uses: SeungJin051/appstore-readme-stats@v1
         with:
           apps: '6754769898'
-          countries: 'us,kr'
-          themes: 'apple-light,github-dark'
+          countries: 'kr,us'
+          themes: 'auto'
           target_branch: 'appstore-stats'
