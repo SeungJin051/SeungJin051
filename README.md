@@ -1,7 +1,6 @@
 <div align="left">
 
 ## Profile
-> FrondEnd Developer
 - **임승진 | Genie**
   - <img src="https://github.com/user-attachments/assets/59e94a32-0a45-4686-a926-67bcde5efae2" width="500" title="jin">
 
@@ -23,7 +22,7 @@
 <a href="https://github.com/SeungJin051/appstore-readme-stats">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-github-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-transparent.svg" />
-    <img alt="App Store Developer Summary" src="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-transparent.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-apple-light.svg" />
+    <img alt="App Store Developer Summary" src="https://raw.githubusercontent.com/SeungJin051/SeungJin051/appstore-stats/appstore-apple-light.svg" />
   </picture>
 </a>
