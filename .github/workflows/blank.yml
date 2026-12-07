@@ -2,7 +2,7 @@ name: Update App Store Stats
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '17 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -12,9 +12,9 @@ jobs:
   update-card:
     runs-on: ubuntu-latest
     steps:
-      - uses: SeungJin051/appstore-readme-stats@main
+      - uses: SeungJin051/appstore-readme-stats@v1
         with:
           apps: '6754769898'
           countries: 'us,kr'
-          themes: 'transparent,github-dark'
+          themes: 'apple-light,github-dark'
           target_branch: 'appstore-stats'
