@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: SeungJin051/appstore-readme-stats@v1
         with:
-          apps: '6754769898'
-          countries: 'kr,us'
+          apps: '6844128533,6754769898'
+          countries: 'us,kr'
           themes: 'auto'
           target_branch: 'appstore-stats'
