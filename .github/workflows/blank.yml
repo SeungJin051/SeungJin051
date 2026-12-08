@@ -3,7 +3,8 @@ name: Update App Store Stats
 on:
   push:
     paths:
-      - '.github/workflows/appstore-stats.yml'
+      - '.github/workflows/*.yml'
+      - '.github/workflows/*.yaml'
   schedule:
     - cron: '17 0 * * *'
   workflow_dispatch:
