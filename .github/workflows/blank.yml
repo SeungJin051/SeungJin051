@@ -1,4 +1,4 @@
-name: Update App Store Stats
+name: Update Profile README Stats
 
 on:
   push:
@@ -18,7 +18,11 @@ jobs:
     steps:
       - uses: SeungJin051/appstore-readme-stats@v1
         with:
-          apps: '6844128533,6754769898'
-          countries: 'us,kr'
+          github_username: 'SeungJin051'
+          oss_contributions: 'true'
+          oss_include: 'reactjs/react.dev, reactjs/ko.react.dev'
+          apps: '6754769898,6844128533'
+          countries: 'kr'
           themes: 'auto'
+          title: 'What I develop'
           target_branch: 'appstore-stats'
